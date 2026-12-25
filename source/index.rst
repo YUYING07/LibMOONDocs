@@ -21,6 +21,7 @@ LibMOON: A Gradient-based MultiObjective OptimizatioN Library in PyTorch
    guide/Task
    guide/Framework
    guide/benchmark
+   results/mobo
 
 .. toctree::
    :maxdepth: 1
