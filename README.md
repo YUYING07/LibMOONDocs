@@ -18,4 +18,6 @@ Open `_build/html/index.html`. Building the site does not require PyTorch.
 
 ## Publish an update
 
-Edit the [manual in the library repository](https://github.com/xzhang2523-c/libmoon/tree/main/readthedocs) first. In this repository, fetch the library and check out the reviewed revision inside the submodule. Build the preview, then commit the updated `libmoon` pointer. Read the Docs builds the revision pinned on `main`.
+Edit the [manual in the library repository](https://github.com/xzhang2523-c/libmoon/tree/main/readthedocs). The [sync workflow](.github/workflows/sync-manual.yml) checks the library's default branch at minute 17 of every hour. To request a check immediately, run **Sync LibMOON manual** from the Actions tab on `main`.
+
+The preview job builds the candidate in a read-only environment and checks its HTML. A separate job advances just the submodule pointer if both repositories still match the checked revisions. Read the Docs then publishes from this pinned revision. A failed preview leaves the published pointer unchanged.
