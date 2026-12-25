@@ -28,3 +28,9 @@ In this notebook, we will guide you through the basic steps of using ``LibMOON``
     solver = BasePSLSolver(problem, solver_name='agg_ls')
     model, _ = solver.solve()
     eval_y = problem.evaluate(model(Tensor(prefs).cuda()))
+
+Multi-objective Bayesian optimization
+=====================================
+
+See :doc:`/results/mobo` for the hypervolume curves, five-seed results
+and downloadable observations for ZDT1, RE21, VLMOP1 and VLMOP2.
